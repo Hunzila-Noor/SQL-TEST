@@ -8,6 +8,8 @@ It includes basic and advanced SQL queries such as:
 - Using SELECT, WHERE, GROUP BY, and ORDER BY  
 - Performing JOINs and subqueries  
 - Testing aggregate functions (SUM, COUNT, AVG, etc.)
+- Creating VIEWS and Stored Procedures.
+
 
 ---
 
